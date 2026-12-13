@@ -28,6 +28,6 @@ for g in range(generations):
     population = new_population
 
 best = max(population, key=fitness)
-print("USN: 1WA24CS217")
+print("USN: 1WA24CS216")
 print("Best solution:", best)
 print("Best fitness:", fitness(best))
