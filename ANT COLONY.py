@@ -2,7 +2,7 @@
 import random
 import math
 
-print("USN: 1WA24CS217")
+print("USN: 1WA24CS216")
 
 cities = {
     "A": (0, 0),
