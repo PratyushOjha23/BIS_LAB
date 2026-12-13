@@ -2,7 +2,7 @@
 import random
 import math
 
-print("USN: 1WA24CS217")
+print("USN: 1WA24CS216")
 
 def fitness(x, y):
     return (x - 3)**2 + (y - 5)**2 + 10
